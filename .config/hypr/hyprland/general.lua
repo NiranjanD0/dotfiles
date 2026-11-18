@@ -58,7 +58,7 @@ hl.config({
         gaps_out = 4,
         gaps_workspaces = 50,
 
-        border_size = 1,
+        border_size = 0,
 
         col = {
             active_border = "rgba(0DB7D455)",

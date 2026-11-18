@@ -19,6 +19,8 @@ hl.on("hyprland.start", function ()
     hl.exec_cmd("wl-paste --type text --watch cliphist store")
     hl.exec_cmd("wl-paste --type image --watch cliphist store")
 
-    -- Cursor
-    hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 24")
+    -- Cursor: dynamically use theme and size configured in DMS settings
+    local cursorTheme = os.getenv("HYPRCURSOR_THEME") or os.getenv("XCURSOR_THEME") or "Breeze_Light"
+    local cursorSize = os.getenv("HYPRCURSOR_SIZE") or os.getenv("XCURSOR_SIZE") or "21"
+    hl.exec_cmd("hyprctl setcursor " .. cursorTheme .. " " .. cursorSize)
 end)

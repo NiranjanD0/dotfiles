@@ -286,6 +286,15 @@ end
 --## Special
 -- hl.bind("SUPER + S", hl.dsp.workspace.toggle_special("special"), { description = "Workspace: Toggle scratchpad" })
 hl.bind("SUPER + mouse:275", hl.dsp.workspace.toggle_special("special"))
+hl.bind("SUPER + grave", hl.dsp.workspace.toggle_special("special"), { description = "Workspace: Toggle special workspace" })
+hl.bind("SUPER + SHIFT + grave", function()
+    local w = hl.get_active_window()
+    if w and w.workspace and string.sub(w.workspace.name, 1, 7) == "special" then
+        hl.dispatch(hl.dsp.window.move({ workspace = "+0" }))
+    else
+        hl.dispatch(hl.dsp.window.move({ workspace = "special:special", follow = false }))
+    end
+end, { description = "Window: Toggle in/out of special workspace" })
 for i = 1, 4 do
     local key = { "BracketLeft", "BracketRight", "Up", "Down" }
     local prefix = { "-1", "+1", "r-5", "r+5" }
