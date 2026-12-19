@@ -12,5 +12,5 @@ hl.config({
 
 hl.window_rule({
     match        = { pin = 1 },
-    border_color = "rgba(81d0f6AA) rgba(81d0f677)",
+    border_color = "rgba(85d3faAA) rgba(85d3fa77)",
 })

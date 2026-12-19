@@ -177,3 +177,4 @@ hl.window_rule({ match = { class = "^(kitty)$" }, float = true, no_blur = false 
 hl.window_rule({ match = { class = "^(kitty)$" }, center = true })
 hl.window_rule({ match = { class = "^(kitty)$" }, size = { "800", "600" } })
 hl.window_rule({ match = { class = "^(kitty)$" }, border_size = 1, border_color = "rgb(ffffff)" })
+hl.window_rule({ match = { class = "^(org\\.kde\\.dolphin)$" }, no_blur = false })
