@@ -55,7 +55,7 @@ hl.config({
     general = {
         -- Gaps and border
         gaps_in = 1,
-        gaps_out = 4,
+        gaps_out = 1,
         gaps_workspaces = 50,
 
         border_size = 0,
@@ -79,7 +79,7 @@ hl.config({
         -- 2 = circle, higher = squircle, 4 = very obvious squircle
         -- Fuck clearly visible squircles. 100% Apple brainrot.
         rounding_power = 2.5,
-        rounding = 13,
+        rounding = 5,
 
         blur = {
             enabled = true,

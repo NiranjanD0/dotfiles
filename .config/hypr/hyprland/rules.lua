@@ -168,6 +168,10 @@ hl.layer_rule({ match = { namespace = "quickshell:wTaskView" }, no_anim = true})
 -- Launchers need to be FAST
 hl.layer_rule({ match = { namespace = "gtk4-layer-shell" }, no_anim = true})
 
+-- DMS Lock entrance/curtain handle their own frame-paced fades
+hl.layer_rule({ match = { namespace = "^dms:lock-curtain$" }, no_anim = true })
+hl.layer_rule({ match = { namespace = "^dms:lock-capture$" }, no_anim = true })
+
 -- Custom
 hl.window_rule({ match = { class = "^(kitty)$" }, float = true, no_blur = false })
 hl.window_rule({ match = { class = "^(kitty)$" }, center = true })
