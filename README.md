@@ -1,48 +1,30 @@
-# My Dotfiles
+# Dotfiles
 
-This repository contains my personal Linux dotfiles and scripts.
-Currently included:
+Personal Arch Linux + Hyprland + Dux Shell (DMS) dotfiles.
 
-* **Zsh / Oh My Zsh**
-* **Kitty terminal**
-* **Hyprland**
-* **waybar**
-* **wofi**
+## Included
 
----
+- **Hyprland** (`hyprland.lua`, `hyprland/`, `dms/`, `hypridle.conf`, `hyprlock.conf`) — Hyprland 0.57+ Lua configuration with custom decorations, window rules, and DMS integration
+- **Dux Shell (DMS)** — Bar/island, launcher, clipboard, keybinds cheatsheet, power menu, and Matugen color hooks (`dms/`)
+- **Kitty** (`kitty/`) — Terminal config with DMS Matugen theme & tabs
+- **Fish** (`fish/`) — Shell configuration
+- **Dolphin & KDE/Qt** (`dolphinrc`, `darklyrc`, `kdeglobals`) — Translucent blurred Darkly theme synced with `DankMatugen`
+- **Wallpapers** (`wallpaper/`)
+- **Legacy** (`quickshell/`, `wlogout/`)
 
-## Installation / Setup
+## Setup
 
-1. Clone the repo:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/NiranjanD0/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ```
 
-2. Install GNU Stow (if not already installed):
+2. Link configurations into `$HOME/.config`:
 
 ```bash
-sudo pacman -S stow      # Arch
-# sudo apt install stow      # Debian/Ubuntu
+./links.sh
 ```
 
-3. Symlink configs to `$HOME`:
-
-   Example,
-
-```bash
-cd ~/dotfiles
-stow zsh
-stow kitty
-stow scripts
-```
-
-4. Verify symlinks:
-
-   Example,
-
-```bash
-ls -l ~/.zshrc
-ls -l ~/.config/kitty/kitty.conf
-```
+> **Note:** Check `links.sh` before running if you already have existing directories in `~/.config/`.
