@@ -1,12 +1,12 @@
-ln -s /home/rio/dotfiles/fish/ /home/rio/.config/
-ln -s /home/rio/dotfiles/hypr/ /home/rio/.config/
-ln -s /home/rio/dotfiles/kitty/ /home/rio/.config/
-ln -s /home/rio/dotfiles/quickshell/ /home/rio/.config/
-ln -s /home/rio/dotfiles/wlogout/ /home/rio/.config/
-ln -sf /home/rio/dotfiles/.agents /home/rio/.agents
-mkdir -p /home/rio/.gemini/config
-ln -sf /home/rio/dotfiles/.agents/rules /home/rio/.gemini/config/rules
-ln -sf /home/rio/dotfiles/.agents/skills /home/rio/.gemini/config/skills
-ln -sf /home/rio/dotfiles/.config/dolphinrc /home/rio/.config/dolphinrc
-ln -sf /home/rio/dotfiles/.config/darklyrc /home/rio/.config/darklyrc
-ln -sf /home/rio/dotfiles/.config/kdeglobals /home/rio/.config/kdeglobals
+ln -s ~/dotfiles/fish/ ~/.config/
+ln -s ~/dotfiles/hypr/ ~/.config/
+ln -s ~/dotfiles/kitty/ ~/.config/
+ln -s ~/dotfiles/quickshell/ ~/.config/
+ln -s ~/dotfiles/wlogout/ ~/.config/
+ln -sf ~/dotfiles/.agents ~/.agents
+mkdir -p ~/.gemini/config
+ln -sf ~/dotfiles/.agents/rules ~/.gemini/config/rules
+ln -sf ~/dotfiles/.agents/skills ~/.gemini/config/skills
+ln -sf ~/dotfiles/.config/dolphinrc ~/.config/dolphinrc
+ln -sf ~/dotfiles/.config/darklyrc ~/.config/darklyrc
+ln -sf ~/dotfiles/.config/kdeglobals ~/.config/kdeglobals
